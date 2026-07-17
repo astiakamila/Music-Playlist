@@ -45,10 +45,14 @@ This project was developed by:
 ```text
 Music-Player/
 │
-├── main.py
 ├── README.md
-├── Playlist Without Shuffle.html
-└── Playlist With Shuffle.html
+├── index.html 
+├── interface with shuffle.png
+├── interface without shuffle.png
+├── Music Player (English version).py
+├── Music Player (Indonesian version).py
+├── music player with shuffle.html 
+└── music player without shuffle.html
 ```
 
 ---
