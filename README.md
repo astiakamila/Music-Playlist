@@ -36,7 +36,6 @@ This project was developed by:
 - Python
 - Pygame
 - HTML
-- CSS
 
 ---
 
